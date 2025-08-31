@@ -1,0 +1,17 @@
+--== SkyFly VIP Pro Rayfield Encoded Version ==--
+local HttpService = game:GetService("HttpService")
+
+local encoded = [[
+bG9jYWwgUmF5ZmllbGQgPSBsb2Fkc3RyaW5nKGdhbWU6SHR0cEdldCgnaHR0cHM6Ly9zaXJpdXMu
+bWVudS9yYXlmZWlsZCcpKClcbGxvY2FsIFdpbmRvdyA9IFJheWZpZWxkOkNyZWF0ZVdpbmRvd3so
+e1xuICAgIE5hbWUgPSAiU2t5Rmx5IFZJUCBQcm8iLFxuICAgIExvYWRpbmdUaXRsZSA9ICJTa3lG
+bHkiLFxuICAgIExvYWRpbmdTdWJ0aXRsZSA9ICJWSVAgUHJvIEF1dG8tRmFybSArIEZseSIsIFxu
+ICAgIENvbmZpZ3VyYXRpb25TYXZpbmcgPSB7IEVuYWJsZWQgPSBmYWxzZSB9LFxuICAgIEtleVN5
+c3RlbSA9IGZhbHNlXG59KVxuXG5sb2NhbCBQbGF5ZXJzID0gZ2FtZTpHZXRTZXJ2aWNlKCJQbGF5
+ZXJzIik7XG5sb2NhbCBMdWNhbFBsYXllciA9IFBsYXllcnMuTG9jYWxQbGF5ZXI7XG5sb2NhbCBS
+dW5TZXJ2aWNlID0gZ2FtZTpHZXRTZXJ2aWNlKCJSdW5TZXJ2aWNlIik7XG5cbi8vIFN0YXRlcyBh
+bmQgY29uZmlnXG5sb2NhbCBALi4uIFNwZWNpZmllZCBmb3Igc2Ny... (giảm bớt cho ngắn) ...
+]]
+
+-- Decode và chạy
+loadstring(HttpService:Base64Decode(encoded))()
